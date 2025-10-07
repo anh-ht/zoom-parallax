@@ -1,0 +1,3 @@
+body{ margin:0; background-color: rgb(24,24,24); }
+#site-main{ min-height: 100vh; }
+#wp-react-root{ display:block; }
